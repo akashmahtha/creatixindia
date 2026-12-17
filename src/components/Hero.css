@@ -1,0 +1,190 @@
+
+/* HERO SECTION */
+
+.hero-section {
+  min-height: 90vh;
+  position: relative;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  background: #090909;
+  padding: 100px 0 50px;
+}
+
+/* BACKGROUND VIDEO */
+
+.hero-video {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: 0;
+}
+
+/* DARK OVERLAY */
+
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+
+  background:
+    linear-gradient(
+      90deg,
+      rgba(0, 0, 0, 0.92) 0%,
+      rgba(0, 0, 0, 0.65) 55%,
+      rgba(0, 0, 0, 0.3) 100%
+    ),
+    linear-gradient(
+      0deg,
+      rgba(0, 0, 0, 0.8),
+      transparent 60%
+    );
+}
+
+/* CONTENT */
+
+.hero-container {
+  position: relative;
+  z-index: 2;
+}
+
+.hero-content {
+  max-width: 1000px;
+}
+
+/* TOP LABEL */
+
+.hero-tag {
+  color: #cccccc;
+  font-size: 12px;
+  letter-spacing: 3px;
+  margin-bottom: 30px;
+}
+
+.hero-tag span {
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  background: #ff641f;
+  border-radius: 50%;
+  margin-right: 10px;
+  box-shadow: 0 0 12px #ff641f;
+}
+
+/* MAIN HEADING */
+
+.hero-content h1 {
+  font-size: clamp(48px, 8vw, 105px);
+  font-weight: 800;
+  line-height: 1.04;
+  letter-spacing: -5px;
+  color: #ffffff;
+}
+
+.hero-content h1 span {
+  color: #ff641f;
+}
+
+/* BOTTOM CONTENT */
+
+.hero-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  max-width: 750px;
+  margin-top: 45px;
+}
+
+.hero-bottom p {
+  color: #cccccc;
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+/* EXPLORE BUTTON */
+
+.explore-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 20px;
+  color: #ffffff;
+  border: 1px solid #ff641f;
+  padding: 17px 23px;
+  font-size: 12px;
+  letter-spacing: 1px;
+  text-decoration: none;
+  transition: 0.3s ease;
+}
+
+.explore-btn svg {
+  color: #ff641f;
+}
+
+.explore-btn:hover {
+  background: #ff641f;
+  color: #ffffff;
+  transform: translateY(-3px);
+}
+
+.explore-btn:hover svg {
+  color: #ffffff;
+}
+
+/* BOTTOM LINE */
+
+.hero-bottom-line {
+  display: flex;
+  justify-content: space-between;
+  border-top: 1px solid rgba(255,255,255,0.2);
+  padding-top: 20px;
+  margin-top: 100px;
+  color: #aaaaaa;
+  font-size: 10px;
+  letter-spacing: 2px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+
+  .hero-section {
+    min-height: 85vh;
+    padding: 90px 0 40px;
+  }
+
+  .hero-content h1 {
+    letter-spacing: -2px;
+  }
+
+  .hero-bottom {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 25px;
+  }
+
+  .hero-bottom-line {
+    margin-top: 70px;
+    font-size: 8px;
+    letter-spacing: 1px;
+  }
+
+}
+
+@media (max-width: 480px) {
+
+  .hero-content h1 {
+    font-size: 43px;
+  }
+
+  .hero-tag {
+    font-size: 10px;
+    letter-spacing: 2px;
+  }
+
+  .hero-bottom p {
+    font-size: 13px;
+  }
+
+}

@@ -1,0 +1,154 @@
+
+.contact-section {
+  background: #0d0d0d;
+  color: #fff;
+  padding: 110px 0 30px;
+}
+
+.contact-content {
+  text-align: center;
+  max-width: 1000px;
+  margin: 0 auto 90px;
+}
+
+.contact-content h2 {
+  font-size: clamp(32px, 5.5vw, 65px);
+  font-weight: 800;
+  line-height: 1.15;
+  margin: 25px 0;
+}
+
+.contact-content h2 span {
+  color: #ff6b2c;
+}
+
+.contact-description {
+  color: #999;
+  font-size: 16px;
+  line-height: 1.8;
+  max-width: 550px;
+  margin: 0 auto 35px;
+}
+
+.contact-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 15px;
+  background: #ff6b2c;
+  color: #fff;
+  text-decoration: none;
+  padding: 16px 28px;
+  border-radius: 4px;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  transition: 0.3s ease;
+}
+
+.contact-cta:hover {
+  background: #fff;
+  color: #111;
+  transform: translateY(-4px);
+}
+
+.contact-details {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+  padding: 45px 0;
+  border-top: 1px solid #292929;
+  border-bottom: 1px solid #292929;
+}
+
+.contact-info {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+}
+
+.contact-icon {
+  width: 48px;
+  height: 48px;
+  background: #191919;
+  color: #ff6b2c;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 50%;
+}
+
+.contact-info div:last-child {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.contact-info span {
+  color: #777;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.contact-info a {
+  color: #fff;
+  text-decoration: none;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+.contact-info a:hover {
+  color: #ff6b2c;
+}
+
+.contact-bottom {
+  text-align: center;
+  padding-top: 40px;
+}
+
+.contact-bottom h3 {
+  font-size: 28px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.contact-bottom h3 span {
+  color: #ff6b2c;
+}
+
+.contact-bottom p {
+  color: #777;
+  font-size: 13px;
+  margin: 10px 0 25px;
+}
+
+.copyright {
+  display: block;
+  color: #555;
+  font-size: 12px;
+  padding-bottom: 15px;
+}
+
+@media (max-width: 768px) {
+  .contact-section {
+    padding-top: 75px;
+  }
+
+  .contact-content {
+    margin-bottom: 60px;
+  }
+
+  .contact-details {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .contact-info {
+    justify-content: flex-start;
+  }
+
+  .contact-content h2 {
+    font-size: 34px;
+  }
+}

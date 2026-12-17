@@ -1,0 +1,227 @@
+
+.video-portfolio {
+  background: #080808;
+  color: #ffffff;
+  padding: 110px 0;
+  overflow: hidden;
+}
+
+.portfolio-heading {
+  max-width: 750px;
+  margin-bottom: 50px;
+}
+
+.section-tag {
+  color: #ff6b2c;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 3px;
+}
+
+.portfolio-heading h2 {
+  font-size: clamp(32px, 5vw, 58px);
+  font-weight: 800;
+  line-height: 1.1;
+  margin: 18px 0;
+}
+
+.portfolio-heading h2 span {
+  color: #ff6b2c;
+}
+
+.portfolio-heading p {
+  color: #999;
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+.portfolio-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 40px;
+}
+
+.portfolio-filters button {
+  background: transparent;
+  border: 1px solid #292929;
+  color: #aaa;
+  padding: 10px 18px;
+  border-radius: 30px;
+  font-size: 13px;
+  font-weight: 600;
+  transition: 0.3s ease;
+}
+
+.portfolio-filters button:hover,
+.portfolio-filters button.active {
+  background: #ff6b2c;
+  color: #fff;
+  border-color: #ff6b2c;
+}
+
+.video-card {
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+.video-card:hover {
+  transform: translateY(-7px);
+}
+
+.video-thumbnail {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+  border-radius: 10px;
+  background: #171717;
+}
+
+.card-preview {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.5s ease;
+}
+
+.video-card:hover .card-preview {
+  transform: scale(1.06);
+}
+
+.video-overlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: rgba(0, 0, 0, 0.18);
+  transition: 0.3s ease;
+}
+
+.video-card:hover .video-overlay {
+  background: rgba(0, 0, 0, 0.42);
+}
+
+.video-play-btn {
+  width: 58px;
+  height: 58px;
+  border-radius: 50%;
+  border: 1px solid rgba(255, 255, 255, 0.7);
+  background: #ff6b2c;
+  color: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: 0.3s ease;
+}
+
+.video-card:hover .video-play-btn {
+  transform: scale(1.12);
+}
+
+.video-category {
+  position: absolute;
+  bottom: 15px;
+  left: 15px;
+  background: rgba(0, 0, 0, 0.75);
+  color: #fff;
+  padding: 7px 12px;
+  border-radius: 4px;
+  font-size: 11px;
+  letter-spacing: 1px;
+}
+
+.video-card-info {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 17px 3px;
+}
+
+.video-card-info h3 {
+  font-size: 16px;
+  font-weight: 600;
+  margin: 0;
+}
+
+.video-card-info svg {
+  color: #ff6b2c;
+}
+
+.no-videos {
+  text-align: center;
+  color: #aaa;
+  padding: 50px 0;
+}
+
+/* Video popup */
+
+.video-modal {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  background: rgba(0, 0, 0, 0.95);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 30px;
+}
+
+.modal-video-container {
+  width: 100%;
+  max-width: 950px;
+}
+
+.modal-video-container video {
+  width: 100%;
+  max-height: 75vh;
+  background: #000;
+  border-radius: 8px;
+}
+
+.modal-video-container h3 {
+  color: #fff;
+  font-size: 18px;
+  margin-top: 15px;
+}
+
+.modal-close {
+  position: absolute;
+  top: 25px;
+  right: 30px;
+  background: transparent;
+  border: none;
+  color: #fff;
+  cursor: pointer;
+}
+
+/* Responsive */
+
+@media (max-width: 768px) {
+  .video-portfolio {
+    padding: 75px 0;
+  }
+
+  .portfolio-heading {
+    margin-bottom: 35px;
+  }
+
+  .portfolio-filters {
+    gap: 8px;
+  }
+
+  .portfolio-filters button {
+    padding: 8px 13px;
+    font-size: 12px;
+  }
+
+  .video-thumbnail {
+    aspect-ratio: 16 / 10;
+  }
+
+  .video-modal {
+    padding: 15px;
+  }
+}

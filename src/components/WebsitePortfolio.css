@@ -1,0 +1,270 @@
+
+.website-section {
+  background: #080808;
+  color: #fff;
+  padding: 110px 0;
+}
+
+/* Main Heading */
+
+.website-heading {
+  max-width: 750px;
+  margin-bottom: 75px;
+}
+
+.website-label {
+  color: #ff6b2c;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 3px;
+}
+
+.website-heading h2 {
+  font-size: clamp(38px, 6vw, 68px);
+  font-weight: 800;
+  line-height: 1.08;
+  margin: 20px 0;
+}
+
+.website-heading h2 span {
+  color: #ff6b2c;
+}
+
+.website-heading p {
+  color: #999;
+  font-size: 16px;
+  line-height: 1.8;
+  max-width: 580px;
+}
+
+/* Subheadings */
+
+.website-subheading {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  gap: 20px;
+  margin-bottom: 30px;
+}
+
+.website-subheading h3 {
+  font-size: 30px;
+  font-weight: 700;
+  margin-top: 12px;
+}
+
+.website-count {
+  color: #999;
+  font-size: 12px;
+  letter-spacing: 2px;
+}
+
+/* Project Cards */
+
+.website-project-card {
+  height: 100%;
+  background: #111;
+  border: 1px solid #252525;
+  transition: 0.3s ease;
+  overflow: hidden;
+}
+
+.website-project-card:hover {
+  border-color: #ff6b2c;
+  transform: translateY(-6px);
+}
+
+.website-project-preview {
+  height: 230px;
+  background: linear-gradient(135deg, #242424, #101010);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: #ff6b2c;
+  position: relative;
+}
+
+.website-project-preview span {
+  position: absolute;
+  top: 18px;
+  left: 20px;
+  color: #888;
+  font-size: 13px;
+}
+
+.website-project-preview p {
+  color: #777;
+  font-size: 11px;
+  letter-spacing: 3px;
+  margin-top: 15px;
+}
+
+/* Project Details */
+
+.website-project-info {
+  padding: 25px;
+}
+
+.website-project-info > span {
+  color: #ff6b2c;
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+.website-project-info h4 {
+  font-size: 21px;
+  font-weight: 700;
+  margin: 12px 0;
+}
+
+.website-project-info p {
+  color: #999;
+  font-size: 14px;
+  line-height: 1.7;
+  min-height: 48px;
+}
+
+.website-project-info a {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: #ff6b2c;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 14px;
+  margin-top: 10px;
+  transition: 0.3s ease;
+}
+
+.website-project-info a:hover {
+  color: #fff;
+  gap: 14px;
+}
+
+/* Services */
+
+.services-heading {
+  margin-top: 110px;
+}
+
+.website-service-card {
+  height: 100%;
+  background: #111;
+  border: 1px solid #252525;
+  padding: 30px;
+  transition: 0.3s ease;
+}
+
+.website-service-card:hover {
+  border-color: #ff6b2c;
+  transform: translateY(-5px);
+}
+
+.website-service-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 35px;
+}
+
+.website-service-icon {
+  color: #ff6b2c;
+}
+
+.website-service-icon svg {
+  width: 30px;
+  height: 30px;
+}
+
+.website-service-top span {
+  color: #666;
+  font-size: 13px;
+}
+
+.website-service-card h4 {
+  font-size: 20px;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+.website-service-card p {
+  color: #999;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+/* CTA */
+
+.website-cta {
+  text-align: center;
+  margin-top: 100px;
+  padding: 55px 20px;
+  background: #111;
+  border: 1px solid #252525;
+}
+
+.website-cta h3 {
+  font-size: 32px;
+  font-weight: 700;
+}
+
+.website-cta p {
+  color: #999;
+  margin: 15px 0;
+}
+
+.website-cta a {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: #ff6b2c;
+  color: #fff;
+  text-decoration: none;
+  padding: 14px 24px;
+  margin-top: 15px;
+  font-weight: 600;
+  transition: 0.3s ease;
+}
+
+.website-cta a:hover {
+  background: #fff;
+  color: #111;
+}
+
+/* Responsive */
+
+@media (max-width: 576px) {
+  .website-section {
+    padding: 75px 0;
+  }
+
+  .website-heading {
+    margin-bottom: 55px;
+  }
+
+  .website-subheading h3 {
+    font-size: 23px;
+  }
+
+  .website-count {
+    font-size: 10px;
+  }
+
+  .website-project-preview {
+    height: 190px;
+  }
+
+  .services-heading {
+    margin-top: 75px;
+  }
+
+  .website-cta {
+    margin-top: 65px;
+  }
+
+  .website-cta h3 {
+    font-size: 26px;
+  }
+}
